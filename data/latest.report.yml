@@ -2,121 +2,121 @@ about:
   description: "Fast, disk space efficient package manager"
   license: MIT
   homepage: https://pnpm.io
-  head: 29a1891
+  head: 9654044
   archived: false
-  latestVersion: "v12.25.1"
-  latestRelease: "v12.25.1"
+  latestVersion: "v12.26.0"
+  latestRelease: "v12.26.0"
   latestPrerelease: "pnpr@0.1.0-alpha.22"
-  collectedAt: 2026-12-01T18:08:46Z
+  collectedAt: 2026-12-02T23:40:53Z
 timeline:
   created: 2016-01-28
-  lastCommit: 2026-12-01
-  lastVersion: 2026-11-29
-  lastRelease: 2026-11-29
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-02
+  lastRelease: 2026-12-02
   lastPrerelease: 2026-11-22
 popularity:
-  star: 37199
-  watcher: 182
-  fork: 2016
-  release: 1241
-  contributor: 764
-  pullRequest: 9340
-  issue: 7035
+  star: 37213
+  watcher: 184
+  fork: 2019
+  release: 1242
+  contributor: 765
+  pullRequest: 9364
+  issue: 7036
 language:
-  Rust: 50872547
+  Rust: 51106097
   JavaScript: 743566
   TypeScript: 259158
-  C++: 115948
-  Shell: 50061
+  C++: 116587
+  Shell: 50090
   Python: 22619
   Pawn: 14809
-  Just: 9450
+  Just: 9761
   NASL: 8584
   HTML: 7165
-  MDX: 5110
+  MDX: 5222
   Dockerfile: 2929
   C: 2018
   PowerShell: 1960
   Batchfile: 141
-totalBytes: 52116065
+totalBytes: 52350706
 recent:
   last30d:
-    since: 2026-11-01
-    release: 18
-    mergedPR: 812
-    openPR: 7
-    closedIssue: 168
+    since: 2026-11-02
+    release: 19
+    mergedPR: 807
+    openPR: 9
+    closedIssue: 162
     openIssue: 1
-    commit: 1214
+    commit: 1261
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 46
-    mergedPR: 1539
-    openPR: 8
-    closedIssue: 356
+    mergedPR: 1544
+    openPR: 10
+    closedIssue: 350
     openIssue: 1
-    commit: 2359
+    commit: 2406
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 73
-    mergedPR: 2621
-    openPR: 8
-    closedIssue: 759
+    mergedPR: 2623
+    openPR: 10
+    closedIssue: 749
     openIssue: 1
-    commit: 4053
+    commit: 4100
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 100
-    mergedPR: 4074
-    openPR: 8
-    closedIssue: 1388
+    mergedPR: 4082
+    openPR: 10
+    closedIssue: 1384
     openIssue: 1
-    commit: 5845
+    commit: 5892
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 100
-    mergedPR: 4951
-    openPR: 8
-    closedIssue: 1955
+    mergedPR: 4970
+    openPR: 10
+    closedIssue: 1956
     openIssue: 1
-    commit: 7392
+    commit: 7439
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 100
-    mergedPR: 5421
-    openPR: 8
-    closedIssue: 2654
+    mergedPR: 5443
+    openPR: 10
+    closedIssue: 2653
     openIssue: 1
-    commit: 6133
+    commit: 6149
 total:
-  release: 1241
-  mergedPR: 7787
-  openPR: 8
-  closedIssue: 7034
+  release: 1242
+  mergedPR: 7809
+  openPR: 10
+  closedIssue: 7035
   openIssue: 1
-  commit: 15859
+  commit: 15881
 ---
 path: /home/runner/.x-repo/github.com/pnpm/pnpm
-collectedAt: 2026-12-01T18:09:28Z
+collectedAt: 2026-12-02T23:41:38Z
 loc:
   Rust:
-    code: 1209570
-    comments: 19591
-    blanks: 106971
-    files: 5228
+    code: 1215318
+    comments: 19607
+    blanks: 107491
+    files: 5255
   Yaml:
-    code: 29571
+    code: 29223
     comments: 104
-    blanks: 7263
+    blanks: 7223
     files: 27
   JavaScript:
-    code: 12753
+    code: 12802
     comments: 992
-    blanks: 1206
-    files: 145
+    blanks: 1210
+    files: 146
   Toml:
-    code: 7316
-    comments: 200
+    code: 7326
+    comments: 198
     blanks: 928
     files: 154
   TypeScript:
@@ -125,10 +125,10 @@ loc:
     blanks: 898
     files: 34
   Json:
-    code: 4869
+    code: 4897
     comments: 0
     blanks: 0
-    files: 83
+    files: 84
   Sql:
     code: 2293
     comments: 658
@@ -139,20 +139,20 @@ loc:
     comments: 4
     blanks: 2
     files: 51
+  Python:
+    code: 477
+    comments: 23
+    blanks: 59
+    files: 3
   Bitbake:
     code: 434
     comments: 0
     blanks: 38
     files: 3
-  Python:
-    code: 426
-    comments: 23
-    blanks: 53
-    files: 2
   Sh:
-    code: 130
+    code: 131
     comments: 42
-    blanks: 15
+    blanks: 16
     files: 5
   C:
     code: 51
@@ -181,19 +181,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 23685
-    blanks: 9622
-    files: 241
+    comments: 23715
+    blanks: 9641
+    files: 242
   Text:
     code: 0
     comments: 10
     blanks: 0
     files: 3
 total:
-  code: 1277550
-  comments: 148856
-  blanks: 132656
-  files: 5993
+  code: 1283096
+  comments: 149265
+  blanks: 133174
+  files: 6024
 ---
 date: "2026-11-23"
 repo:
@@ -360,4 +360,4 @@ checks:
       - 'Info: SAST configuration detected: CodeQL'
       - 'Info: all commits (30) are checked with a SAST tool'
 ---
-{"id":462716507,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAwORNs4blH5b","tag_name":"v12.25.1","target_commitish":"main","name":"pnpm 12.25.1","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-11-29T21:25:01Z","updated_at":"2026-11-29T22:40:44Z","published_at":"2026-11-29T22:40:44Z","assets":[{"id":810135307,"node_id":"RA_kwDOAwORNs4wSa8L","name":"pnpm-android-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":25080122,"digest":"sha256:c68b68cb2ff2e5ef054929ba9176eaac829133ca3535919c1a335d870f15dd20","download_count":18,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135322,"node_id":"RA_kwDOAwORNs4wSa8a","name":"pnpm-android-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":27169661,"digest":"sha256:def3fc01fd0c8a0f784ab3ec97416873dac3862e309a3d71fec3d9abf9b83996","download_count":15,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135316,"node_id":"RA_kwDOAwORNs4wSa8U","name":"pnpm-darwin-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":23715137,"digest":"sha256:4085aac529c6583d0e6805079a4826faec4f1dbf7c6b5bceb178badf7b58d489","download_count":1778,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135315,"node_id":"RA_kwDOAwORNs4wSa8T","name":"pnpm-darwin-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":26284408,"digest":"sha256:368bb745c246dd31c34b4173217f751a4b4f23aa1df5fbd8b8411e3fdf648c17","download_count":371,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135319,"node_id":"RA_kwDOAwORNs4wSa8X","name":"pnpm-freebsd-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":26912741,"digest":"sha256:14430f72b036ff48282cef7b687a368d2a67c1a5d3c341375db30ea9fa96293c","download_count":13,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135312,"node_id":"RA_kwDOAwORNs4wSa8Q","name":"pnpm-linux-arm64-musl.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":24556324,"digest":"sha256:300e60a1109d5b086a96b696c63d35bad1478f6a3f9145f3d6d9f64d0fd58cb9","download_count":250,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135311,"node_id":"RA_kwDOAwORNs4wSa8P","name":"pnpm-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":24522528,"digest":"sha256:808a65b1794fd9da3f573e250694fd643c5c756c3c4dd54df36dafb165c710a3","download_count":3250,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135308,"node_id":"RA_kwDOAwORNs4wSa8M","name":"pnpm-linux-loong64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":25611466,"digest":"sha256:1411c2cc0fcb4382cbfd7efd11730ab2607d1b549151bb5b7ba2aac6511998f7","download_count":16,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135313,"node_id":"RA_kwDOAwORNs4wSa8R","name":"pnpm-linux-ppc64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":28535184,"digest":"sha256:3f0ee7fa1194c6e078ff8ebd07ab218288e356e2fb7ee4979167ad448341a6a1","download_count":15,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135320,"node_id":"RA_kwDOAwORNs4wSa8Y","name":"pnpm-linux-riscv64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":26183342,"digest":"sha256:9140acc8e65263cadcfc1e911d2c77d254128054200d5b73b4638715418fc5a2","download_count":17,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135317,"node_id":"RA_kwDOAwORNs4wSa8V","name":"pnpm-linux-s390x.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":29299196,"digest":"sha256:ec3b633d9ebaec5f589b2e4612a15b51a3cde4143fb458ea42919df3133f5e2a","download_count":14,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135321,"node_id":"RA_kwDOAwORNs4wSa8Z","name":"pnpm-linux-x64-musl.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":27118363,"digest":"sha256:2c52728e059553e48cf8556c9a8d74baaa495f40f278cc8cbfe78fa360a76ad0","download_count":333,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135310,"node_id":"RA_kwDOAwORNs4wSa8O","name":"pnpm-linux-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":27033666,"digest":"sha256:390495e98adbed7ff00d8c2828d68ee39ad0b5bd95490e1e1be745e5fdbb7723","download_count":8460,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135306,"node_id":"RA_kwDOAwORNs4wSa8K","name":"pnpm-netbsd-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":26873990,"digest":"sha256:cc48a55d97512ccf3e52545d14078b773a04ed5b5308c50be7dc1396619d6950","download_count":16,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135314,"node_id":"RA_kwDOAwORNs4wSa8S","name":"pnpm-win32-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":23389098,"digest":"sha256:757e456024335b301b20cce7085810232bf84c79db1cc78304c3e438f165ddfe","download_count":108,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135329,"node_id":"RA_kwDOAwORNs4wSa8h","name":"pnpm-win32-x64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":24986886,"digest":"sha256:729c9e30a2d00c1d8fb36e179e7e90d1d0da885da6ce4df8c22fb393c390d101","download_count":4035,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"}],"body":"### Patch Changes\r\n\r\n- A crate installed globally with `rustup` can now run `cargo` and `rustc` outside a Rust project. pnpm sets `stable` as the default toolchain of the rustup it installs. `cargo dylint` failed with \"Could not find git dependency root\" before it had built its lint library. Add the crate again to fix an existing install.\r\n\r\n<!-- sponsors -->\r\n\r\n## Platinum Sponsors\r\n\r\n<table>\r\n  <tbody>\r\n    <tr>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://bit.cloud/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://pnpm.io/img/users/bit.svg\" width=\"80\" alt=\"Bit\"></a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://openai.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/openai_dark.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/openai_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/openai_dark.svg\" width=\"160\" alt=\"OpenAI\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://notion.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/notion.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/notion_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/notion.svg\" width=\"80\" alt=\"Notion\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n    </tr>\r\n    <tr>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://coderabbit.ai/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/coderabbit.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/coderabbit_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/coderabbit.svg\" width=\"220\" alt=\"CodeRabbit\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://www.cloudflare.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/cloudflare.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/cloudflare_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/cloudflare.svg\" width=\"160\" alt=\"Cloudflare\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n    </tr>\r\n  </tbody>\r\n</table>\r\n\r\n## Gold Sponsors\r\n\r\n<table>\r\n  <tbody>\r\n    <tr>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://sanity.io/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/sanity.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/sanity_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/sanity.svg\" width=\"120\" alt=\"Sanity\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://discord.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/discord.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/discord_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/discord.svg\" width=\"220\" alt=\"Discord\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://vite.dev/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://pnpm.io/img/users/vitejs.svg\" width=\"42\" alt=\"Vite\"></a>\r\n      </td>\r\n    </tr>\r\n    <tr>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://serpapi.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/serpapi_dark.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/serpapi_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/serpapi_dark.svg\" width=\"160\" alt=\"SerpApi\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://stackblitz.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/stackblitz.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/stackblitz_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/stackblitz.svg\" width=\"190\" alt=\"Stackblitz\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://workleap.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/workleap.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/workleap_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/workleap.svg\" width=\"190\" alt=\"Workleap\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n    </tr>\r\n    <tr>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://nx.dev/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/nx.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/nx_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/nx.svg\" width=\"50\" alt=\"Nx\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://latitude.so/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/latitude.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/latitude_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/latitude.svg\" width=\"160\" alt=\"Latitude\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://syntax.fm/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/syntaxfm.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/syntaxfm_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/syntaxfm.svg\" width=\"90\" alt=\"Syntax\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n    </tr>\r\n  </tbody>\r\n</table>\r\n\r\n<!-- sponsors end -->\r\n","reactions":{"total_count":3,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":3,"eyes":0}}
+{"id":462716507,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAwORNs4blH5b","tag_name":"v12.25.1","target_commitish":"main","name":"pnpm 12.25.1","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-11-29T21:25:01Z","updated_at":"2026-11-29T22:40:44Z","published_at":"2026-11-29T22:40:44Z","assets":[{"id":810135307,"node_id":"RA_kwDOAwORNs4wSa8L","name":"pnpm-android-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":25080122,"digest":"sha256:c68b68cb2ff2e5ef054929ba9176eaac829133ca3535919c1a335d870f15dd20","download_count":23,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135322,"node_id":"RA_kwDOAwORNs4wSa8a","name":"pnpm-android-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":27169661,"digest":"sha256:def3fc01fd0c8a0f784ab3ec97416873dac3862e309a3d71fec3d9abf9b83996","download_count":17,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135316,"node_id":"RA_kwDOAwORNs4wSa8U","name":"pnpm-darwin-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":23715137,"digest":"sha256:4085aac529c6583d0e6805079a4826faec4f1dbf7c6b5bceb178badf7b58d489","download_count":3887,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135315,"node_id":"RA_kwDOAwORNs4wSa8T","name":"pnpm-darwin-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":26284408,"digest":"sha256:368bb745c246dd31c34b4173217f751a4b4f23aa1df5fbd8b8411e3fdf648c17","download_count":845,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135319,"node_id":"RA_kwDOAwORNs4wSa8X","name":"pnpm-freebsd-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":26912741,"digest":"sha256:14430f72b036ff48282cef7b687a368d2a67c1a5d3c341375db30ea9fa96293c","download_count":15,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135312,"node_id":"RA_kwDOAwORNs4wSa8Q","name":"pnpm-linux-arm64-musl.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":24556324,"digest":"sha256:300e60a1109d5b086a96b696c63d35bad1478f6a3f9145f3d6d9f64d0fd58cb9","download_count":567,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135311,"node_id":"RA_kwDOAwORNs4wSa8P","name":"pnpm-linux-arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":24522528,"digest":"sha256:808a65b1794fd9da3f573e250694fd643c5c756c3c4dd54df36dafb165c710a3","download_count":7833,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135308,"node_id":"RA_kwDOAwORNs4wSa8M","name":"pnpm-linux-loong64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":25611466,"digest":"sha256:1411c2cc0fcb4382cbfd7efd11730ab2607d1b549151bb5b7ba2aac6511998f7","download_count":18,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135313,"node_id":"RA_kwDOAwORNs4wSa8R","name":"pnpm-linux-ppc64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":28535184,"digest":"sha256:3f0ee7fa1194c6e078ff8ebd07ab218288e356e2fb7ee4979167ad448341a6a1","download_count":17,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135320,"node_id":"RA_kwDOAwORNs4wSa8Y","name":"pnpm-linux-riscv64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":26183342,"digest":"sha256:9140acc8e65263cadcfc1e911d2c77d254128054200d5b73b4638715418fc5a2","download_count":19,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135317,"node_id":"RA_kwDOAwORNs4wSa8V","name":"pnpm-linux-s390x.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":29299196,"digest":"sha256:ec3b633d9ebaec5f589b2e4612a15b51a3cde4143fb458ea42919df3133f5e2a","download_count":16,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135321,"node_id":"RA_kwDOAwORNs4wSa8Z","name":"pnpm-linux-x64-musl.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":27118363,"digest":"sha256:2c52728e059553e48cf8556c9a8d74baaa495f40f278cc8cbfe78fa360a76ad0","download_count":797,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135310,"node_id":"RA_kwDOAwORNs4wSa8O","name":"pnpm-linux-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":27033666,"digest":"sha256:390495e98adbed7ff00d8c2828d68ee39ad0b5bd95490e1e1be745e5fdbb7723","download_count":20760,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135306,"node_id":"RA_kwDOAwORNs4wSa8K","name":"pnpm-netbsd-x64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":26873990,"digest":"sha256:cc48a55d97512ccf3e52545d14078b773a04ed5b5308c50be7dc1396619d6950","download_count":18,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135314,"node_id":"RA_kwDOAwORNs4wSa8S","name":"pnpm-win32-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":23389098,"digest":"sha256:757e456024335b301b20cce7085810232bf84c79db1cc78304c3e438f165ddfe","download_count":201,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"},{"id":810135329,"node_id":"RA_kwDOAwORNs4wSa8h","name":"pnpm-win32-x64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":24986886,"digest":"sha256:729c9e30a2d00c1d8fb36e179e7e90d1d0da885da6ce4df8c22fb393c390d101","download_count":7494,"created_at":"2026-11-29T22:30:56Z","updated_at":"2026-11-29T22:30:58Z"}],"body":"### Patch Changes\r\n\r\n- A crate installed globally with `rustup` can now run `cargo` and `rustc` outside a Rust project. pnpm sets `stable` as the default toolchain of the rustup it installs. `cargo dylint` failed with \"Could not find git dependency root\" before it had built its lint library. Add the crate again to fix an existing install.\r\n\r\n<!-- sponsors -->\r\n\r\n## Platinum Sponsors\r\n\r\n<table>\r\n  <tbody>\r\n    <tr>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://bit.cloud/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://pnpm.io/img/users/bit.svg\" width=\"80\" alt=\"Bit\"></a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://openai.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/openai_dark.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/openai_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/openai_dark.svg\" width=\"160\" alt=\"OpenAI\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://notion.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/notion.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/notion_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/notion.svg\" width=\"80\" alt=\"Notion\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n    </tr>\r\n    <tr>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://coderabbit.ai/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/coderabbit.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/coderabbit_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/coderabbit.svg\" width=\"220\" alt=\"CodeRabbit\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://www.cloudflare.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/cloudflare.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/cloudflare_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/cloudflare.svg\" width=\"160\" alt=\"Cloudflare\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n    </tr>\r\n  </tbody>\r\n</table>\r\n\r\n## Gold Sponsors\r\n\r\n<table>\r\n  <tbody>\r\n    <tr>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://sanity.io/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/sanity.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/sanity_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/sanity.svg\" width=\"120\" alt=\"Sanity\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://discord.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/discord.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/discord_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/discord.svg\" width=\"220\" alt=\"Discord\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://vite.dev/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://pnpm.io/img/users/vitejs.svg\" width=\"42\" alt=\"Vite\"></a>\r\n      </td>\r\n    </tr>\r\n    <tr>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://serpapi.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/serpapi_dark.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/serpapi_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/serpapi_dark.svg\" width=\"160\" alt=\"SerpApi\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://stackblitz.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/stackblitz.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/stackblitz_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/stackblitz.svg\" width=\"190\" alt=\"Stackblitz\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://workleap.com/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/workleap.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/workleap_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/workleap.svg\" width=\"190\" alt=\"Workleap\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n    </tr>\r\n    <tr>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://nx.dev/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/nx.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/nx_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/nx.svg\" width=\"50\" alt=\"Nx\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://latitude.so/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/latitude.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/latitude_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/latitude.svg\" width=\"160\" alt=\"Latitude\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n      <td align=\"center\" valign=\"middle\">\r\n        <a href=\"https://syntax.fm/?utm_source=pnpm&utm_medium=release_notes\" target=\"_blank\" rel=\"noopener noreferrer\">\r\n          <picture>\r\n            <source media=\"(prefers-color-scheme: light)\" srcset=\"https://pnpm.io/img/users/syntaxfm.svg\" />\r\n            <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://pnpm.io/img/users/syntaxfm_light.svg\" />\r\n            <img src=\"https://pnpm.io/img/users/syntaxfm.svg\" width=\"90\" alt=\"Syntax\" />\r\n          </picture>\r\n        </a>\r\n      </td>\r\n    </tr>\r\n  </tbody>\r\n</table>\r\n\r\n<!-- sponsors end -->\r\n","reactions":{"total_count":3,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":3,"eyes":0}}

@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 25080122,
       "digest": "sha256:c68b68cb2ff2e5ef054929ba9176eaac829133ca3535919c1a335d870f15dd20",
-      "download_count": 18,
+      "download_count": 23,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-android-arm64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 27169661,
       "digest": "sha256:def3fc01fd0c8a0f784ab3ec97416873dac3862e309a3d71fec3d9abf9b83996",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-android-x64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 23715137,
       "digest": "sha256:4085aac529c6583d0e6805079a4826faec4f1dbf7c6b5bceb178badf7b58d489",
-      "download_count": 1778,
+      "download_count": 3887,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-darwin-arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 26284408,
       "digest": "sha256:368bb745c246dd31c34b4173217f751a4b4f23aa1df5fbd8b8411e3fdf648c17",
-      "download_count": 371,
+      "download_count": 845,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-darwin-x64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 26912741,
       "digest": "sha256:14430f72b036ff48282cef7b687a368d2a67c1a5d3c341375db30ea9fa96293c",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-freebsd-x64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 24556324,
       "digest": "sha256:300e60a1109d5b086a96b696c63d35bad1478f6a3f9145f3d6d9f64d0fd58cb9",
-      "download_count": 250,
+      "download_count": 567,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-arm64-musl.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 24522528,
       "digest": "sha256:808a65b1794fd9da3f573e250694fd643c5c756c3c4dd54df36dafb165c710a3",
-      "download_count": 3250,
+      "download_count": 7833,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 25611466,
       "digest": "sha256:1411c2cc0fcb4382cbfd7efd11730ab2607d1b549151bb5b7ba2aac6511998f7",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-loong64.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 28535184,
       "digest": "sha256:3f0ee7fa1194c6e078ff8ebd07ab218288e356e2fb7ee4979167ad448341a6a1",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-ppc64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 26183342,
       "digest": "sha256:9140acc8e65263cadcfc1e911d2c77d254128054200d5b73b4638715418fc5a2",
-      "download_count": 17,
+      "download_count": 19,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-riscv64.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 29299196,
       "digest": "sha256:ec3b633d9ebaec5f589b2e4612a15b51a3cde4143fb458ea42919df3133f5e2a",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-s390x.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 27118363,
       "digest": "sha256:2c52728e059553e48cf8556c9a8d74baaa495f40f278cc8cbfe78fa360a76ad0",
-      "download_count": 333,
+      "download_count": 797,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-x64-musl.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 27033666,
       "digest": "sha256:390495e98adbed7ff00d8c2828d68ee39ad0b5bd95490e1e1be745e5fdbb7723",
-      "download_count": 8460,
+      "download_count": 20760,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-x64.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 26873990,
       "digest": "sha256:cc48a55d97512ccf3e52545d14078b773a04ed5b5308c50be7dc1396619d6950",
-      "download_count": 16,
+      "download_count": 18,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-netbsd-x64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 23389098,
       "digest": "sha256:757e456024335b301b20cce7085810232bf84c79db1cc78304c3e438f165ddfe",
-      "download_count": 108,
+      "download_count": 201,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-win32-arm64.zip"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 24986886,
       "digest": "sha256:729c9e30a2d00c1d8fb36e179e7e90d1d0da885da6ce4df8c22fb393c390d101",
-      "download_count": 4035,
+      "download_count": 7494,
       "created_at": "2026-11-29T22:30:56Z",
       "updated_at": "2026-11-29T22:30:58Z",
       "browser_download_url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-win32-x64.zip"
