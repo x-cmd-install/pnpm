@@ -14,14 +14,14 @@ x install pnpm
 
 ## Code insight
 
-Total: **1,295,283** lines of code across **5718** files in the top 5 languages.
+Total: **1,309,151** lines of code across **5758** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,229,546 | 19,726 | 108,727 | 5341 |
-| Yaml | 29,232 | 104 | 7,226 | 27 |
-| JavaScript | 13,714 | 1,072 | 1,297 | 152 |
-| Toml | 7,557 | 204 | 965 | 164 |
+| Rust | 1,242,890 | 19,809 | 109,737 | 5379 |
+| Yaml | 29,264 | 104 | 7,226 | 27 |
+| JavaScript | 13,962 | 1,109 | 1,321 | 152 |
+| Toml | 7,613 | 209 | 969 | 166 |
 | TypeScript | 5,823 | 1,268 | 912 | 34 |
 
 ## OpenSSF Scorecard
@@ -42,28 +42,28 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v12.27.0` (2026-12-04)
-- **Last commit**: 2026-12-05
+- **Latest**: `v12.28.0` (2026-12-07)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 37,221 · **Forks**: 2,023 · **Open issues**: 7,044 · **Contributors**: 768
+- **Stars**: 37,235 · **Forks**: 2,029 · **Open issues**: 7,056 · **Contributors**: 770
 
 ## Totals (cumulative)
 
-- **Releases**: 1243 · **Merged PRs**: 7879 · **Open PRs**: 10 · **Closed issues**: 7044 · **Open issues**: 0 · **Commits**: 15923
+- **Releases**: 1244 · **Merged PRs**: 7918 · **Open PRs**: 7 · **Closed issues**: 7055 · **Open issues**: 1 · **Commits**: 15957
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 17 | 706 | 9 | 129 | 0 | 1035 |
-| last60d | 2026-10-07 | 42 | 1515 | 10 | 322 | 0 | 2266 |
-| 90d | 2026-09-07 | 69 | 2598 | 10 | 707 | 0 | 3987 |
-| last180d | 2026-06-09 | 100 | 4107 | 10 | 1378 | 0 | 5868 |
-| 360d | 2025-12-11 | 100 | 5033 | 10 | 1957 | 0 | 7510 |
-| last720d | 2024-12-16 | 100 | 5510 | 10 | 2653 | 0 | 6188 |
+| 30d | 2026-11-08 | 18 | 687 | 6 | 133 | 1 | 1112 |
+| last60d | 2026-10-09 | 43 | 1476 | 6 | 318 | 1 | 2343 |
+| 90d | 2026-09-09 | 69 | 2590 | 7 | 684 | 1 | 4064 |
+| last180d | 2026-06-11 | 100 | 4118 | 7 | 1380 | 1 | 5945 |
+| 360d | 2025-12-13 | 100 | 5067 | 7 | 1966 | 1 | 7587 |
+| last720d | 2024-12-18 | 100 | 5545 | 7 | 2660 | 1 | 6218 |
 
 ## Release assets
 
@@ -86,6 +86,20 @@ Lowest-scoring checks:
 | [pnpm-win32-arm64.zip](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-win32-arm64.zip) | 22.6 MiB | `native/win/arm64` |
 | [pnpm-win32-x64.zip](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-win32-x64.zip) | 24.1 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **134** distros on [repology.org](https://repology.org/project/pnpm). **9** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `12.26.0` | ⚠️ outdated |
+| Homebrew | `12.26.0` | ⚠️ outdated |
+| Fedora rawhide | `10.33.0` | ⚠️ outdated |
+| Nix unstable | `12.9.0` | ⚠️ outdated |
+| Void | `11.8.0` | ⚠️ outdated |
+| Alpine edge | `11.29.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `11.28.11` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for pnpm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pnpm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +109,4 @@ Install metadata for pnpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:47:06Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:38:02Z._
