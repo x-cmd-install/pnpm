@@ -14,14 +14,14 @@ x install pnpm
 
 ## 代码洞察
 
-合计: **1,309,151** 行代码（覆盖前 5 种语言、共 **5758** 个文件）。
+合计: **1,319,452** 行代码（覆盖前 5 种语言、共 **5834** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 1,242,890 | 19,809 | 109,737 | 5379 |
+| Rust | 1,252,945 | 19,873 | 110,748 | 5448 |
 | Yaml | 29,264 | 104 | 7,226 | 27 |
-| JavaScript | 13,962 | 1,109 | 1,321 | 152 |
-| Toml | 7,613 | 209 | 969 | 166 |
+| JavaScript | 14,012 | 1,113 | 1,325 | 152 |
+| Toml | 7,809 | 209 | 997 | 173 |
 | TypeScript | 5,823 | 1,268 | 912 | 34 |
 
 ## OpenSSF Scorecard 评分
@@ -43,57 +43,57 @@ x install pnpm
 ## 发布
 
 - **最新版本**: `v12.28.0` (2026-12-07)
-- **最近提交**: 2026-12-08
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 16 个
 
 ## 流行度
 
-- **Star**: 37,235 · **Fork**: 2,029 · **开放 issue**: 7,056 · **贡献者**: 770
+- **Star**: 37,244 · **Fork**: 2,033 · **开放 issue**: 7,059 · **贡献者**: 770
 
 ## 累计统计
 
-- **发布数**: 1244 · **已合并 PR**: 7918 · **开放 PR**: 7 · **已关闭 issue**: 7055 · **开放 issue**: 1 · **提交数**: 15957
+- **发布数**: 1244 · **已合并 PR**: 7942 · **开放 PR**: 16 · **已关闭 issue**: 7058 · **开放 issue**: 1 · **提交数**: 15972
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 18 | 687 | 6 | 133 | 1 | 1112 |
-| last60d | 2026-10-09 | 43 | 1476 | 6 | 318 | 1 | 2343 |
-| 90d | 2026-09-09 | 69 | 2590 | 7 | 684 | 1 | 4064 |
-| last180d | 2026-06-11 | 100 | 4118 | 7 | 1380 | 1 | 5945 |
-| 360d | 2025-12-13 | 100 | 5067 | 7 | 1966 | 1 | 7587 |
-| last720d | 2024-12-18 | 100 | 5545 | 7 | 2660 | 1 | 6218 |
+| 30d | 2026-11-09 | 18 | 697 | 15 | 131 | 1 | 1144 |
+| last60d | 2026-10-10 | 40 | 1478 | 15 | 319 | 1 | 2375 |
+| 90d | 2026-09-10 | 69 | 2573 | 16 | 665 | 1 | 4096 |
+| last180d | 2026-06-12 | 100 | 4118 | 16 | 1378 | 1 | 5977 |
+| 360d | 2025-12-14 | 100 | 5089 | 16 | 1965 | 1 | 7619 |
+| last720d | 2024-12-19 | 100 | 5567 | 16 | 2659 | 1 | 6228 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [pnpm-android-arm64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-android-arm64.tar.gz) | 24.2 MiB | `native/linux/arm64` |
-| [pnpm-android-x64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-android-x64.tar.gz) | 26.2 MiB | `native/unknown` |
-| [pnpm-darwin-arm64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-darwin-arm64.tar.gz) | 22.9 MiB | `native/darwin/arm64` |
-| [pnpm-darwin-x64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-darwin-x64.tar.gz) | 25.4 MiB | `native/darwin/x64` |
-| [pnpm-freebsd-x64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-freebsd-x64.tar.gz) | 26.0 MiB | `native/unknown` |
-| [pnpm-linux-arm64-musl.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-linux-arm64-musl.tar.gz) | 23.7 MiB | `native/linux/arm64/musl` |
-| [pnpm-linux-arm64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-linux-arm64.tar.gz) | 23.7 MiB | `native/linux/arm64` |
-| [pnpm-linux-loong64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-linux-loong64.tar.gz) | 24.7 MiB | `native/unknown` |
-| [pnpm-linux-ppc64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-linux-ppc64.tar.gz) | 27.6 MiB | `native/unknown` |
-| [pnpm-linux-riscv64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-linux-riscv64.tar.gz) | 25.3 MiB | `native/linux/riscv64` |
-| [pnpm-linux-s390x.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-linux-s390x.tar.gz) | 28.3 MiB | `native/unknown` |
-| [pnpm-linux-x64-musl.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-linux-x64-musl.tar.gz) | 26.2 MiB | `native/unknown` |
-| [pnpm-linux-x64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-linux-x64.tar.gz) | 26.1 MiB | `native/unknown` |
-| [pnpm-netbsd-x64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-netbsd-x64.tar.gz) | 26.0 MiB | `native/unknown` |
-| [pnpm-win32-arm64.zip](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-win32-arm64.zip) | 22.6 MiB | `native/win/arm64` |
-| [pnpm-win32-x64.zip](https://github.com/pnpm/pnpm/releases/download/v12.26.0/pnpm-win32-x64.zip) | 24.1 MiB | `native/win/x64` |
+| [pnpm-android-arm64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-android-arm64.tar.gz) | 24.7 MiB | `native/linux/arm64` |
+| [pnpm-android-x64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-android-x64.tar.gz) | 26.7 MiB | `native/unknown` |
+| [pnpm-darwin-arm64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-darwin-arm64.tar.gz) | 23.4 MiB | `native/darwin/arm64` |
+| [pnpm-darwin-x64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-darwin-x64.tar.gz) | 25.9 MiB | `native/darwin/x64` |
+| [pnpm-freebsd-x64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-freebsd-x64.tar.gz) | 26.5 MiB | `native/unknown` |
+| [pnpm-linux-arm64-musl.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-arm64-musl.tar.gz) | 24.1 MiB | `native/linux/arm64/musl` |
+| [pnpm-linux-arm64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-arm64.tar.gz) | 24.1 MiB | `native/linux/arm64` |
+| [pnpm-linux-loong64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-loong64.tar.gz) | 25.2 MiB | `native/unknown` |
+| [pnpm-linux-ppc64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-ppc64.tar.gz) | 28.1 MiB | `native/unknown` |
+| [pnpm-linux-riscv64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-riscv64.tar.gz) | 25.8 MiB | `native/linux/riscv64` |
+| [pnpm-linux-s390x.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-s390x.tar.gz) | 28.8 MiB | `native/unknown` |
+| [pnpm-linux-x64-musl.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-x64-musl.tar.gz) | 26.7 MiB | `native/unknown` |
+| [pnpm-linux-x64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-linux-x64.tar.gz) | 26.6 MiB | `native/unknown` |
+| [pnpm-netbsd-x64.tar.gz](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-netbsd-x64.tar.gz) | 26.5 MiB | `native/unknown` |
+| [pnpm-win32-arm64.zip](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-win32-arm64.zip) | 23.0 MiB | `native/win/arm64` |
+| [pnpm-win32-x64.zip](https://github.com/pnpm/pnpm/releases/download/v12.28.0/pnpm-win32-x64.zip) | 24.6 MiB | `native/win/x64` |
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/pnpm) 上共有 **134** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**78** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/pnpm) 上共有 **138** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**79** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
-| Arch | `12.26.0` | ⚠️ outdated |
-| Homebrew | `12.26.0` | ⚠️ outdated |
+| Arch | `12.28.0` | ✅ latest |
+| Homebrew | `12.28.0` | ✅ latest |
 | Fedora rawhide | `10.33.0` | ⚠️ outdated |
 | Nix unstable | `12.9.0` | ⚠️ outdated |
 | Void | `11.8.0` | ⚠️ outdated |
@@ -109,4 +109,4 @@ pnpm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T11:38:03Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T12:00:15Z._
