@@ -1,3 +1,39 @@
+- repo: crux_37
+  subrepo: contrib
+  srcname: pnpm
+  visiblename: pnpm
+  version: 10.11.0
+  origversion: null
+  status: outdated
+  summary: Fast, disk space efficient package manager
+  maintainers:
+    - tbier@posteo.de
+- repo: crux_38
+  subrepo: contrib
+  srcname: pnpm
+  visiblename: pnpm
+  version: 12.29.0
+  origversion: null
+  status: newest
+  summary: Fast, disk space efficient package manager
+  maintainers:
+    - tbier@posteo.de
+- repo: chocolatey
+  binname: pnpm
+  visiblename: pnpm
+  version: 12.26.0
+  origversion: null
+  status: outdated
+  summary: Fast, disk space efficient package manager for Node-based projects.
+- repo: chromebrew
+  srcname: pnpm
+  visiblename: pnpm
+  version: 12.27.0
+  origversion: null
+  status: outdated
+  summary: Fast, disk space efficient package manager
+  licenses:
+    - MIT
 - repo: aerynos
   srcname: pnpm
   visiblename: pnpm
@@ -431,7 +467,7 @@
   srcname: lang-js/pnpm
   binname: pnpm
   visiblename: pnpm
-  version: 12.20.0
+  version: 12.23.0
   origversion: null
   status: outdated
   summary: Package manager for Node.js
@@ -446,7 +482,7 @@
   visiblename: pnpm
   version: 12.28.0
   origversion: 12.28.0-1
-  status: newest
+  status: outdated
   summary: Fast, disk space efficient package manager
   licenses:
     - MIT
@@ -467,53 +503,17 @@
   srcname: pnpm
   binname: pnpm
   visiblename: pnpm
-  version: 12.24.0
-  origversion: 12.24.0-1
+  version: 12.28.0
+  origversion: 12.28.0-1
   status: outdated
   summary: Fast, disk space efficient package manager
   licenses:
     - MIT
-- repo: chocolatey
-  binname: pnpm
-  visiblename: pnpm
-  version: 12.26.0
-  origversion: null
-  status: outdated
-  summary: Fast, disk space efficient package manager for Node-based projects.
-- repo: chromebrew
-  srcname: pnpm
-  visiblename: pnpm
-  version: 12.27.0
-  origversion: null
-  status: outdated
-  summary: Fast, disk space efficient package manager
-  licenses:
-    - MIT
-- repo: crux_37
-  subrepo: contrib
-  srcname: pnpm
-  visiblename: pnpm
-  version: 10.11.0
-  origversion: null
-  status: outdated
-  summary: Fast, disk space efficient package manager
-  maintainers:
-    - tbier@posteo.de
-- repo: crux_38
-  subrepo: contrib
-  srcname: pnpm
-  visiblename: pnpm
-  version: 12.27.0
-  origversion: null
-  status: outdated
-  summary: Fast, disk space efficient package manager
-  maintainers:
-    - tbier@posteo.de
 - repo: exherbo
   subrepo: arbor
   srcname: dev-node/pnpm
   visiblename: dev-node/pnpm
-  version: 12.28.0
+  version: 12.29.0
   origversion: null
   status: newest
   summary: Fast, disk space efficient package manager
@@ -521,20 +521,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - dev-node
-- repo: fedora_40
-  subrepo: release
-  srcname: nodejs-pnpm
-  binnames:
-    - pnpm
-  visiblename: nodejs-pnpm
-  version: 8.12.0
-  origversion: 8.12.0-3.fc40
-  status: legacy
-  summary: Fast, disk space efficient package manager
-  licenses:
-    - MIT AND Apache-2.0 AND BSD-2-Clause AND ISC
-  categories:
-    - Unspecified
 - repo: fedora_40
   subrepo: updates
   srcname: nodejs-pnpm
@@ -549,14 +535,14 @@
     - MIT AND Apache-2.0 AND BSD-2-Clause AND ISC
   categories:
     - Unspecified
-- repo: fedora_41
+- repo: fedora_40
   subrepo: release
   srcname: nodejs-pnpm
   binnames:
     - pnpm
   visiblename: nodejs-pnpm
-  version: 9.0.6
-  origversion: 9.0.6-2.fc41
+  version: 8.12.0
+  origversion: 8.12.0-3.fc40
   status: legacy
   summary: Fast, disk space efficient package manager
   licenses:
@@ -577,17 +563,20 @@
     - MIT AND Apache-2.0 AND BSD-2-Clause AND ISC
   categories:
     - Unspecified
-- repo: nix_stable_24_05
-  srcname: pnpm
-  visiblename: pnpm
-  version: 9.7.0
-  origversion: null
-  status: outdated
-  summary: Fast, disk space efficient package manager for JavaScript
-  maintainers:
-    - contact@scrumplex.net
+- repo: fedora_41
+  subrepo: release
+  srcname: nodejs-pnpm
+  binnames:
+    - pnpm
+  visiblename: nodejs-pnpm
+  version: 9.0.6
+  origversion: 9.0.6-2.fc41
+  status: legacy
+  summary: Fast, disk space efficient package manager
   licenses:
-    - MIT
+    - MIT AND Apache-2.0 AND BSD-2-Clause AND ISC
+  categories:
+    - Unspecified
 - repo: fedora_42
   subrepo: updates
   srcname: nodejs-pnpm
@@ -617,20 +606,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: updates
-  srcname: nodejs-pnpm
-  binnames:
-    - pnpm
-  visiblename: nodejs-pnpm
-  version: 10.33.0
-  origversion: 10.33.0-1.fc43
-  status: outdated
-  summary: Fast, disk space efficient package manager
-  licenses:
-    - MIT AND Apache-2.0 AND BSD-2-Clause AND ISC
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: release
   srcname: nodejs-pnpm
   binnames:
@@ -644,14 +619,14 @@
     - MIT AND Apache-2.0 AND BSD-2-Clause AND ISC
   categories:
     - Unspecified
-- repo: fedora_44
+- repo: fedora_43
   subrepo: updates
   srcname: nodejs-pnpm
   binnames:
     - pnpm
   visiblename: nodejs-pnpm
   version: 10.33.0
-  origversion: 10.33.0-1.fc44
+  origversion: 10.33.0-1.fc43
   status: outdated
   summary: Fast, disk space efficient package manager
   licenses:
@@ -667,6 +642,20 @@
   version: 10.27.0
   origversion: 10.27.0-2.fc44
   status: legacy
+  summary: Fast, disk space efficient package manager
+  licenses:
+    - MIT AND Apache-2.0 AND BSD-2-Clause AND ISC
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: nodejs-pnpm
+  binnames:
+    - pnpm
+  visiblename: nodejs-pnpm
+  version: 10.33.0
+  origversion: 10.33.0-1.fc44
+  status: outdated
   summary: Fast, disk space efficient package manager
   licenses:
     - MIT AND Apache-2.0 AND BSD-2-Clause AND ISC
@@ -726,16 +715,6 @@
     - MIT
   categories:
     - sys-apps
-- repo: msys2_ucrt64
-  srcname: mingw-w64-pnpm
-  binname: mingw-w64-ucrt-x86_64-pnpm
-  visiblename: mingw-w64-ucrt-x86_64-pnpm
-  version: 12.27.0
-  origversion: 12.27.0-1
-  status: outdated
-  summary: Fast, disk space efficient package manager (mingw-w64)
-  licenses:
-    - spdx:MIT
 - repo: gentoo_ovl_guru
   srcname: sys-apps/pnpm-bin
   visiblename: sys-apps/pnpm-bin
@@ -765,7 +744,7 @@
 - repo: homebrew
   srcname: pnpm
   visiblename: pnpm
-  version: 12.28.0
+  version: 12.29.0
   origversion: null
   status: newest
   summary: Fast, disk space efficient package manager
@@ -779,14 +758,14 @@
 - repo: homebrew
   srcname: pnpm@10
   visiblename: pnpm@10
-  version: 10.34.9
+  version: 10.34.10
   origversion: null
   status: legacy
   summary: Fast, disk space efficient package manager
 - repo: homebrew
   srcname: pnpm@11
   visiblename: pnpm@11
-  version: 11.29.0
+  version: 11.29.1
   origversion: null
   status: legacy
   summary: Fast, disk space efficient package manager
@@ -802,21 +781,8 @@
   srcname: pnpm
   binname: pnpm
   visiblename: pnpm
-  version: 12.27.0
-  origversion: 12.27.0-1
-  status: outdated
-  summary: Fast, disk space efficient package manager
-  maintainers:
-    - demm@kaosx.us
-  licenses:
-    - MIT
-- repo: kaos_build
-  subrepo: build
-  srcname: pnpm
-  binname: pnpm
-  visiblename: pnpm
-  version: 12.28.0
-  origversion: 12.28.0-1
+  version: 12.29.0
+  origversion: 12.29.0-1
   status: newest
   summary: Fast, disk space efficient package manager
   maintainers:
@@ -862,19 +828,6 @@
     - MIT
   categories:
     - sys-apps
-- repo: nix_stable_24_05
-  srcname: nodePackages.pnpm
-  visiblename: pnpm
-  version: 8.15.5
-  origversion: null
-  status: legacy
-  summary: Fast, disk space efficient package manager
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
-  categories:
-    - nodePackages
 - repo: liguros_develop
   srcname: sys-apps/pnpm-bin
   visiblename: sys-apps/pnpm-bin
@@ -996,8 +949,8 @@
   srcname: pnpm
   binname: pnpm
   visiblename: pnpm
-  version: 12.27.0
-  origversion: 12.27.0-1
+  version: 12.28.0
+  origversion: 12.28.0-1
   status: outdated
   summary: Fast, disk space efficient package manager
   licenses:
@@ -1006,8 +959,8 @@
   srcname: mingw-w64-pnpm
   binname: mingw-w64-clang-x86_64-pnpm
   visiblename: mingw-w64-clang-x86_64-pnpm
-  version: 12.27.0
-  origversion: 12.27.0-1
+  version: 12.28.0
+  origversion: 12.28.0-1
   status: outdated
   summary: Fast, disk space efficient package manager (mingw-w64)
   licenses:
@@ -1016,12 +969,35 @@
   srcname: mingw-w64-pnpm
   binname: mingw-w64-clang-aarch64-pnpm
   visiblename: mingw-w64-clang-aarch64-pnpm
-  version: 12.27.0
-  origversion: 12.27.0-1
+  version: 12.28.0
+  origversion: 12.28.0-1
   status: outdated
   summary: Fast, disk space efficient package manager (mingw-w64)
   licenses:
     - spdx:MIT
+- repo: msys2_ucrt64
+  srcname: mingw-w64-pnpm
+  binname: mingw-w64-ucrt-x86_64-pnpm
+  visiblename: mingw-w64-ucrt-x86_64-pnpm
+  version: 12.28.0
+  origversion: 12.28.0-1
+  status: outdated
+  summary: Fast, disk space efficient package manager (mingw-w64)
+  licenses:
+    - spdx:MIT
+- repo: nix_stable_24_05
+  srcname: nodePackages.pnpm
+  visiblename: pnpm
+  version: 8.15.5
+  origversion: null
+  status: legacy
+  summary: Fast, disk space efficient package manager
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
+  categories:
+    - nodePackages
 - repo: nix_stable_24_05
   srcname: nodePackages_latest.pnpm
   visiblename: pnpm
@@ -1035,6 +1011,17 @@
     - MIT
   categories:
     - nodePackages_latest
+- repo: nix_stable_24_05
+  srcname: pnpm
+  visiblename: pnpm
+  version: 9.7.0
+  origversion: null
+  status: outdated
+  summary: Fast, disk space efficient package manager for JavaScript
+  maintainers:
+    - contact@scrumplex.net
+  licenses:
+    - MIT
 - repo: nix_stable_24_05
   srcname: pnpm_8
   visiblename: pnpm
@@ -1202,20 +1189,6 @@
     - gutyina.gergo.2@gmail.com
   licenses:
     - MIT
-- repo: solus
-  srcname: pnpm
-  binname: pnpm
-  visiblename: pnpm
-  version: 12.25.1
-  origversion: null
-  status: outdated
-  summary: Fast, disk space efficient package manager
-  maintainers:
-    - maddock.evan@vivaldi.net
-  licenses:
-    - MIT
-  categories:
-    - programming.tools
 - repo: nix_stable_26_05
   srcname: pnpm_10_latest
   visiblename: pnpm
@@ -1372,15 +1345,6 @@
     - gutyina.gergo.2@gmail.com
   licenses:
     - MIT
-- repo: wikidata
-  srcname: Q118939881
-  visiblename: pnpm
-  version: 12.0.0
-  origversion: null
-  status: outdated
-  summary: disk space efficient package manager for JavaScript
-  licenses:
-    - MIT License
 - repo: nix_unstable
   srcname: pnpm_10_29_2
   visiblename: pnpm
@@ -1423,24 +1387,8 @@
   binnames:
     - pnpm
   visiblename: pnpm
-  version: 12.27.0
-  origversion: 12.27.0-1mamba
-  status: legacy
-  summary: Fast, disk space efficient package manager
-  maintainers:
-    - silvan@openmamba.org
-  licenses:
-    - MIT
-  categories:
-    - System/Tools
-- repo: openmamba
-  subrepo: devel-makedist
-  srcname: pnpm
-  binnames:
-    - pnpm
-  visiblename: pnpm
-  version: 12.28.0
-  origversion: 12.28.0-1mamba
+  version: 12.29.0
+  origversion: 12.29.0-1mamba
   status: newest
   summary: Fast, disk space efficient package manager
   maintainers:
@@ -1504,6 +1452,15 @@
     - MIT
   categories:
     - Development/Languages/Other
+- repo: wakemeops
+  subrepo: dev
+  binname: pnpm
+  visiblename: pnpm
+  version: 12.16.1
+  origversion: 12.16.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: pacstall
   srcname: pnpm-bin
   binname: pnpm-bin
@@ -1518,7 +1475,7 @@
   srcname: devel/pnpm
   binname: pnpm
   visiblename: devel/pnpm
-  version: 12.26.0
+  version: 12.28.0
   origversion: null
   status: outdated
   summary: Fast, disk space efficient package manager
@@ -1548,7 +1505,7 @@
   subrepo: main
   binname: pnpm
   visiblename: pnpm
-  version: 12.28.0
+  version: 12.29.0
   origversion: null
   status: newest
   licenses:
@@ -1563,6 +1520,20 @@
     - andrew.clemons@gmail.com
   categories:
     - development
+- repo: solus
+  srcname: pnpm
+  binname: pnpm
+  visiblename: pnpm
+  version: 12.25.1
+  origversion: null
+  status: outdated
+  summary: Fast, disk space efficient package manager
+  maintainers:
+    - maddock.evan@vivaldi.net
+  licenses:
+    - MIT
+  categories:
+    - programming.tools
 - repo: solus
   srcname: pnpm
   binname: pnpm-dbginfo
@@ -1581,8 +1552,8 @@
   subrepo: extra
   srcname: pnpm
   visiblename: pnpm
-  version: 12.28.0
-  origversion: 12.28.0-1
+  version: 12.29.0
+  origversion: 12.29.0-1
   status: newest
   summary: Fast, disk space efficient package manager for JavaScript and Node.js
   maintainers:
@@ -1591,7 +1562,7 @@
   srcname: pnpm
   binname: pnpm
   visiblename: pnpm
-  version: 12.28.0
+  version: 12.29.0
   origversion: null
   status: newest
   summary: Fast, disk space efficient package manager for JavaScript
@@ -1614,9 +1585,18 @@
   subrepo: dev
   binname: pnpm
   visiblename: pnpm
+  version: 12.29.0
+  origversion: 12.29.0-1~ops2deb
+  status: newest
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: pnpm
+  visiblename: pnpm
   version: 12.28.0
   origversion: 12.28.0-1~ops2deb
-  status: newest
+  status: legacy
   maintainers:
     - ops2deb@upciti.com
 - repo: wakemeops
@@ -1650,15 +1630,6 @@
   subrepo: dev
   binname: pnpm
   visiblename: pnpm
-  version: 12.16.1
-  origversion: 12.16.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: dev
-  binname: pnpm
-  visiblename: pnpm
   version: 12.15.0
   origversion: 12.15.0-1~ops2deb
   status: legacy
@@ -1682,3 +1653,12 @@
   status: legacy
   maintainers:
     - ops2deb@upciti.com
+- repo: wikidata
+  srcname: Q118939881
+  visiblename: pnpm
+  version: 12.0.0
+  origversion: null
+  status: outdated
+  summary: disk space efficient package manager for JavaScript
+  licenses:
+    - MIT License
