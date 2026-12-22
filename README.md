@@ -14,14 +14,14 @@ x install pnpm
 
 ## Code insight
 
-Total: **1,376,646** lines of code across **6042** files in the top 5 languages.
+Total: **1,386,317** lines of code across **6074** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 1,308,661 | 20,038 | 115,715 | 5652 |
+| Rust | 1,318,280 | 20,191 | 116,686 | 5683 |
 | Yaml | 29,083 | 104 | 7,207 | 27 |
 | JavaScript | 15,068 | 1,202 | 1,442 | 152 |
-| Toml | 7,860 | 203 | 1,005 | 175 |
+| Toml | 7,911 | 212 | 1,008 | 176 |
 | TypeScript | 6,352 | 1,318 | 981 | 36 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v12.30.1` (2026-12-17)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-22
 - **Assets in release**: 16
 
 ## Popularity
 
-- **Stars**: 37,298 · **Forks**: 2,046 · **Open issues**: 7,203 · **Contributors**: 782
+- **Stars**: 37,316 · **Forks**: 2,052 · **Open issues**: 7,203 · **Contributors**: 785
 
 ## Totals (cumulative)
 
-- **Releases**: 1252 · **Merged PRs**: 8231 · **Open PRs**: 18 · **Closed issues**: 7201 · **Open issues**: 2 · **Commits**: 16242
+- **Releases**: 1252 · **Merged PRs**: 8250 · **Open PRs**: 7 · **Closed issues**: 7203 · **Open issues**: 0 · **Commits**: 16259
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 17 | 639 | 17 | 220 | 2 | 987 |
-| last60d | 2026-10-22 | 38 | 1450 | 17 | 384 | 2 | 2385 |
-| 90d | 2026-09-22 | 69 | 2560 | 18 | 671 | 2 | 3528 |
-| last180d | 2026-06-24 | 100 | 4230 | 18 | 1465 | 2 | 6244 |
-| 360d | 2025-12-26 | 100 | 5353 | 18 | 2090 | 2 | 8134 |
-| last720d | 2024-12-31 | 100 | 5838 | 18 | 2790 | 2 | 6474 |
+| 30d | 2026-11-22 | 17 | 630 | 6 | 217 | 0 | 1025 |
+| last60d | 2026-10-23 | 37 | 1443 | 6 | 378 | 0 | 2423 |
+| 90d | 2026-09-23 | 68 | 2477 | 7 | 656 | 0 | 3566 |
+| last180d | 2026-06-25 | 100 | 4215 | 7 | 1463 | 0 | 6282 |
+| 360d | 2025-12-27 | 100 | 5371 | 7 | 2091 | 0 | 8172 |
+| last720d | 2025-01-01 | 100 | 5857 | 7 | 2790 | 0 | 6489 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for pnpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:47:55Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:49:28Z._
