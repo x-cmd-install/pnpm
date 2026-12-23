@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 37,316 · **Forks**: 2,052 · **Open issues**: 7,203 · **Contributors**: 785
+- **Stars**: 37,334 · **Forks**: 2,059 · **Open issues**: 7,205 · **Contributors**: 785
 
 ## Totals (cumulative)
 
-- **Releases**: 1252 · **Merged PRs**: 8250 · **Open PRs**: 7 · **Closed issues**: 7203 · **Open issues**: 0 · **Commits**: 16259
+- **Releases**: 1252 · **Merged PRs**: 8250 · **Open PRs**: 12 · **Closed issues**: 7203 · **Open issues**: 2 · **Commits**: 16259
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 17 | 630 | 6 | 217 | 0 | 1025 |
-| last60d | 2026-10-23 | 37 | 1443 | 6 | 378 | 0 | 2423 |
-| 90d | 2026-09-23 | 68 | 2477 | 7 | 656 | 0 | 3566 |
-| last180d | 2026-06-25 | 100 | 4215 | 7 | 1463 | 0 | 6282 |
-| 360d | 2025-12-27 | 100 | 5371 | 7 | 2091 | 0 | 8172 |
-| last720d | 2025-01-01 | 100 | 5857 | 7 | 2790 | 0 | 6489 |
+| 30d | 2026-11-23 | 14 | 619 | 11 | 211 | 2 | 1025 |
+| last60d | 2026-10-24 | 37 | 1429 | 11 | 374 | 2 | 2423 |
+| 90d | 2026-09-24 | 68 | 2347 | 12 | 633 | 2 | 3566 |
+| last180d | 2026-06-26 | 100 | 4203 | 12 | 1462 | 2 | 6282 |
+| 360d | 2025-12-28 | 100 | 5370 | 12 | 2091 | 2 | 8172 |
+| last720d | 2025-01-02 | 100 | 5854 | 12 | 2790 | 2 | 6488 |
 
 ## Release assets
 
@@ -95,4 +95,4 @@ Install metadata for pnpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:49:28Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:13:58Z._
