@@ -1,0 +1,362 @@
+about:
+  description: "Fast, disk space efficient package manager"
+  license: MIT
+  homepage: https://pnpm.io
+  head: 12bbd6a
+  archived: false
+  latestVersion: "v10.34.11"
+  latestRelease: "v10.34.11"
+  latestPrerelease: "v13.0.0-alpha.1"
+  collectedAt: 2027-01-02T06:32:23Z
+timeline:
+  created: 2016-01-28
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-30
+  lastRelease: 2026-12-30
+  lastPrerelease: 2026-12-30
+popularity:
+  star: 37410
+  watcher: 210
+  fork: 2081
+  release: 1257
+  contributor: 803
+  pullRequest: 10046
+  issue: 7274
+language:
+  Rust: 56803229
+  JavaScript: 861132
+  TypeScript: 306378
+  C++: 138842
+  Shell: 49726
+  Python: 23380
+  Pawn: 14809
+  NASL: 8584
+  Just: 8365
+  HTML: 7165
+  MDX: 5955
+  Dockerfile: 4094
+  C: 2018
+  Batchfile: 2001
+  PowerShell: 1960
+totalBytes: 58237638
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 15
+    mergedPR: 608
+    openPR: 5
+    closedIssue: 233
+    openIssue: 0
+    commit: 1162
+  last60d:
+    since: 2026-11-03
+    release: 34
+    mergedPR: 1411
+    openPR: 5
+    closedIssue: 393
+    openIssue: 0
+    commit: 2576
+  last90d:
+    since: 2026-10-04
+    release: 59
+    mergedPR: 2184
+    openPR: 6
+    closedIssue: 582
+    openIssue: 0
+    commit: 3708
+  last180d:
+    since: 2026-07-06
+    release: 100
+    mergedPR: 4341
+    openPR: 6
+    closedIssue: 1488
+    openIssue: 0
+    commit: 6613
+  last360d:
+    since: 2026-01-07
+    release: 100
+    mergedPR: 5561
+    openPR: 6
+    closedIssue: 2151
+    openIssue: 0
+    commit: 8566
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 6059
+    openPR: 6
+    closedIssue: 2846
+    openIssue: 0
+    commit: 6656
+total:
+  release: 1257
+  mergedPR: 8461
+  openPR: 6
+  closedIssue: 7274
+  openIssue: 0
+  commit: 16444
+---
+path: /home/runner/.x-repo/github.com/pnpm/pnpm
+collectedAt: 2027-01-02T06:33:03Z
+loc:
+  Rust:
+    code: 1358619
+    comments: 20365
+    blanks: 119735
+    files: 5837
+  Yaml:
+    code: 29087
+    comments: 104
+    blanks: 7207
+    files: 27
+  JavaScript:
+    code: 15100
+    comments: 1206
+    blanks: 1443
+    files: 152
+  Toml:
+    code: 7968
+    comments: 212
+    blanks: 1012
+    files: 177
+  TypeScript:
+    code: 6584
+    comments: 1326
+    blanks: 1013
+    files: 36
+  Json:
+    code: 4929
+    comments: 0
+    blanks: 0
+    files: 85
+  Sql:
+    code: 2450
+    comments: 721
+    blanks: 291
+    files: 18
+  Svg:
+    code: 919
+    comments: 4
+    blanks: 2
+    files: 51
+  Python:
+    code: 499
+    comments: 27
+    blanks: 61
+    files: 3
+  Bitbake:
+    code: 495
+    comments: 0
+    blanks: 38
+    files: 3
+  Sh:
+    code: 118
+    comments: 41
+    blanks: 14
+    files: 4
+  Dockerfile:
+    code: 64
+    comments: 22
+    blanks: 22
+    files: 2
+  C:
+    code: 51
+    comments: 0
+    blanks: 3
+    files: 1
+  PowerShell:
+    code: 43
+    comments: 0
+    blanks: 0
+    files: 1
+  Batch:
+    code: 41
+    comments: 0
+    blanks: 0
+    files: 6
+  Html:
+    code: 37
+    comments: 0
+    blanks: 0
+    files: 3
+  Markdown:
+    code: 0
+    comments: 24002
+    blanks: 9956
+    files: 245
+  Text:
+    code: 0
+    comments: 10
+    blanks: 0
+    files: 3
+total:
+  code: 1430763
+  comments: 158934
+  blanks: 146520
+  files: 6654
+---
+date: "2026-11-23"
+repo:
+  name: github.com/pnpm/pnpm
+  commit: 4396ef2399d43c3ced772b05e8f18add632c4bde
+scorecard:
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
+score: 7.7
+checks:
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 28 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Code-Review
+    score: 9
+    reason: Found 28/30 approved changesets -- score normalized to 9
+    details: null
+  - name: Security-Policy
+    score: 10
+    reason: security policy file detected
+    details:
+      - 'Info: security policy file detected: SECURITY.md:1'
+      - 'Info: Found linked content: SECURITY.md:1'
+      - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
+      - 'Info: Found text in security policy: SECURITY.md:1'
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: CII-Best-Practices
+    score: 0
+    reason: no effort to earn an OpenSSF best practices badge detected
+    details: null
+  - name: Token-Permissions
+    score: 0
+    reason: detected GitHub workflow tokens with excessive permissions
+    details:
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/ci.yml:30'
+      - 'Info: jobLevel ''pull-requests'' permission set to ''read'': .github/workflows/ci.yml:31'
+      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/codeql-analysis.yml:33'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/codeql-analysis.yml:34'
+      - 'Info: jobLevel ''attestations'' permission set to ''read'': .github/workflows/docker.yml:27'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/docker.yml:23'
+      - 'Info: found token with ''none'' permissions: .github/workflows/notify-regression.yml:1'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/pacquet-integrated-benchmark.yml:834'
+      - 'Warn: jobLevel ''checks'' permission set to ''write'': .github/workflows/pacquet-integrated-benchmark.yml:835'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/pacquet-micro-benchmark.yml:103'
+      - 'Info: found token with ''none'' permissions: .github/workflows/pr-review-automation.yml:1'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:233'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:120'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:1695'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:1426'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:1854'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:1457'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:861'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:327'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:1157'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:1784'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:1901'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:1246'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:276'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:1610'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:71'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:670'
+      - 'Info: found token with ''none'' permissions: .github/workflows/release.yml:1'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:535'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/release.yml:1062'
+      - 'Warn: jobLevel ''actions'' permission set to ''write'': .github/workflows/sync-docs.yml:32'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/triage-issues.yml:32'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/update-latest.yml:47'
+      - 'Info: found token with ''none'' permissions: .github/workflows/update-latest.yml:1'
+      - 'Warn: jobLevel ''contents'' permission set to ''write'': .github/workflows/update-latest.yml:264'
+      - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/zizmor.yml:26'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/zizmor.yml:25'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/audit.yml:12'
+      - 'Warn: topLevel ''actions'' permission set to ''write'': .github/workflows/cancel-unapproved-workflows.yml:11'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/cargo-equivalence.yml:12'
+      - 'Info: topLevel ''actions'' permission set to ''read'': .github/workflows/ci-performance-bencher-upload.yml:14'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci-performance-bencher-upload.yml:13'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ci.yml:19'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/codeql-analysis.yml:24'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/create-release-pr.yml:30'
+      - 'Warn: no topLevel permission defined: .github/workflows/docker.yml:1'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/docs.yml:25'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/ecosystem-e2e.yml:12'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/netbsd-vm.yml:19'
+      - 'Warn: no topLevel permission defined: .github/workflows/notify-regression.yml:1'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/pacquet-cargo-unused.yml:7'
+      - 'Info: topLevel ''pull-requests'' permission set to ''read'': .github/workflows/pacquet-ci.yml:12'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/pacquet-ci.yml:11'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/pacquet-codecov.yml:6'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/pacquet-engine-size.yml:26'
+      - 'Warn: topLevel ''checks'' permission set to ''write'': .github/workflows/pacquet-integrated-benchmark-comment.yml:28'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/pacquet-integrated-benchmark-comment.yml:24'
+      - 'Info: topLevel ''actions'' permission set to ''read'': .github/workflows/pacquet-integrated-benchmark-comment.yml:25'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/pacquet-integrated-benchmark.yml:97'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/pacquet-micro-benchmark.yml:24'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/peer-resolution-oracles.yml:4'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/pnpm-wasm.yml:4'
+      - 'Info: found token with ''none'' permissions: .github/workflows/pr-review-automation-privileged.yml:1'
+      - 'Info: found token with ''none'' permissions: .github/workflows/pr-review-automation.yml:1'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/prose.yml:17'
+      - 'Warn: no topLevel permission defined: .github/workflows/release.yml:1'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/sync-docs.yml:21'
+      - 'Warn: no topLevel permission defined: .github/workflows/triage-issues.yml:1'
+      - 'Info: found token with ''none'' permissions: .github/workflows/update-latest.yml:1'
+      - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/update-lockfile.yml:9'
+      - 'Info: topLevel ''contents'' permission set to ''read'': .github/workflows/version-switch-matrix.yml:10'
+      - 'Info: found token with ''none'' permissions: .github/workflows/zizmor.yml:1'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: Pinned-Dependencies
+    score: 10
+    reason: all dependencies are pinned
+    details:
+      - 'Info: 137 out of 137 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:  87 out of  87 third-party GitHubAction dependencies pinned'
+      - 'Info:   3 out of   3 containerImage dependencies pinned'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
+  - name: Branch-Protection
+    score: 5
+    reason: branch protection is not maximal on development and all release branches
+    details:
+      - 'Info: ''allow deletion'' disabled on branch ''main'''
+      - 'Info: ''force pushes'' disabled on branch ''main'''
+      - 'Info: ''branch protection settings apply to administrators'' is required to merge on branch ''main'''
+      - 'Warn: ''stale review dismissal'' is disabled on branch ''main'''
+      - 'Warn: required approving review count is 1 on branch ''main'''
+      - 'Info: codeowner review is required on branch ''main'''
+      - 'Warn: ''last push approval'' is disabled on branch ''main'''
+      - 'Info: status check found to merge onto on branch ''main'''
+      - 'Info: PRs are required in order to make changes on branch ''main'''
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/docker.yml:17'
+  - name: Signed-Releases
+    score: 10
+    reason: 5 out of the last 5 releases have a total of 0 signed artifacts and 5 immutable releases.
+    details:
+      - 'Info: immutable release: v12.23.0: https://api.github.com/repos/pnpm/pnpm/releases/454449113'
+      - 'Info: immutable release: v11.29.0: https://api.github.com/repos/pnpm/pnpm/releases/454479596'
+      - 'Info: immutable release: pnpr@0.1.0-alpha.22: https://api.github.com/repos/pnpm/pnpm/releases/454394161'
+      - 'Info: immutable release: v12.22.0: https://api.github.com/repos/pnpm/pnpm/releases/449108884'
+      - 'Info: immutable release: v11.28.13: https://api.github.com/repos/pnpm/pnpm/releases/448904849'
+  - name: SAST
+    score: 10
+    reason: SAST tool is run on all commits
+    details:
+      - 'Info: SAST configuration detected: CodeQL'
+      - 'Info: all commits (30) are checked with a SAST tool'
+---
